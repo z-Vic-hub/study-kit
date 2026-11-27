@@ -1,0 +1,45 @@
+# Python and editor output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+_env/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Personal profiles; empty templates in assets/ remain tracked
+.study_kit_profile.md
+.study_kit_profile.json
+.study-kit.write.lock
+.study-kit.review-recovery.json
+/学习库/
+/study-kit/学习库/
+
+# Local host configuration and credentials
+.env
+.env.*
+!.env.example
+.credentials*
+.dsh/
+.codex/
+.agents/
+.aws/
+*.pem
+*.key
+
+# Runtime data, validation scratch files, and build archives
+/validation/
+/study-kit/validation/
+/_deployment/
+/_compressed/
+/tmp/
+/dist/
+/build/
+*.log
+*.zip
+*.tmp

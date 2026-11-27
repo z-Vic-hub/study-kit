@@ -1,0 +1,228 @@
+{
+  "version": "2.5.3",
+  "release_date": "2026-11-18",
+  "source_files": [
+    {
+      "path": "用户简明说明.md",
+      "sha256": "e44283efc2411b481bbefd1f1aa9e66eff6d085ddc2eaf202036df3a54044413"
+    },
+    {
+      "path": "IMPORT.md",
+      "sha256": "0069445a324d35808a9d033d972f288677899c8efadcf3d7d7379230700c40ab"
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "3626995e62eda6044c3683cce47ea084b73d43235ea7d690953870c18d12d9dc"
+    },
+    {
+      "path": "references/user_profile.md",
+      "sha256": "093973c5b18071924109733a9ea42754b90e661009459ebb84ae925eeb3a9fe6"
+    },
+    {
+      "path": "references/onboarding.md",
+      "sha256": "e4e009080535bc22c5f879b25681521d48656efb43f845ae0db8efba23a2ff19"
+    },
+    {
+      "path": "references/library.md",
+      "sha256": "c013d1bb42898a4be549878f88ac8db88c86571149de5f2ee35209e06476f837"
+    },
+    {
+      "path": "references/teach.md",
+      "sha256": "2d61275d95950dec4d8df9ea2339fc61ea9ec5d8e7259ae3db872075427d3bbf"
+    },
+    {
+      "path": "references/quiz.md",
+      "sha256": "b9af0031e593e986a72e11a201a418ff5798948ca4855ae76c1385dc3da29cc3"
+    },
+    {
+      "path": "references/review.md",
+      "sha256": "49459f4cd3000a540a5c9facfcc71e6149fc3a9b7cda33d6fcf9bc0e5f709358"
+    },
+    {
+      "path": "references/exam.md",
+      "sha256": "a14648ad9ac335fb1cfc8739902a0c12e577fd3f5b44de7f07be73e83e07c8a7"
+    },
+    {
+      "path": "references/quickref.md",
+      "sha256": "66ca49f0fd78787574ffa8d1a6590c5057fe55ca4fd9351c1634d9a6d594f7d5"
+    },
+    {
+      "path": "references/notes.md",
+      "sha256": "8d8915f85f30c75f58eea8f4e3ee9d72e753558448837284fa3e3afb09c2bc26"
+    },
+    {
+      "path": "references/note_refine.md",
+      "sha256": "0063f7e419426bd22a55d4eaa7a4ff6b8093a4013bdaa1550420ee406d4c7ad7"
+    },
+    {
+      "path": "references/weekly.md",
+      "sha256": "96545173d3c5f6c72cfb25888be7d9fec9c4ffc9965bf90f02a3c82cfac414ad"
+    },
+    {
+      "path": "references/video_course.md",
+      "sha256": "b6ab9b3a6fadf4c19cea1301913b1359f73fee0514fd138806ac3188ecf04605"
+    },
+    {
+      "path": "references/academic_integrity.md",
+      "sha256": "e4fbb53c82ac1b3541ad4f455158daaabd927bb5053be78ea1bb49d75dfd2a72"
+    },
+    {
+      "path": "references/papers.md",
+      "sha256": "c6cd76ef58c3618082f3f3d8cc158b103c9ff66b9c99ec11faa8baabec21d2f7"
+    },
+    {
+      "path": "references/research.md",
+      "sha256": "62736d135c446c34eda1854f81f815ca5058d7bbea18123aa157f357f769d49e"
+    },
+    {
+      "path": "references/thesis.md",
+      "sha256": "b50122e270ef19c320df6f4227741578842409194f27a9049586a72ef258f115"
+    },
+    {
+      "path": "references/connections.md",
+      "sha256": "acf337f951b031335a832ad9f6485cabea2c36dd609252a648e09648e2b576a6"
+    },
+    {
+      "path": "references/tools.md",
+      "sha256": "4a04fe004edf4352396bf91e8c473f4211b4889747cfdb32ca2f4a68ec982310"
+    },
+    {
+      "path": "assets/course/大纲与进度.md",
+      "sha256": "02ca2c01a9f2a9df060bbc6ba9d2173c1f6fcc240882794b37830b84533337c4"
+    },
+    {
+      "path": "assets/course/笔记/索引.md",
+      "sha256": "60ab800c602fa3953370cb47edc258df323c04e2706cc04d6ba48456736ece40"
+    },
+    {
+      "path": "assets/course/课程主页.md",
+      "sha256": "44e9ca5839a5e06293ccca6b40dcef5fb51252749bf669e336065027f6d8b6e3"
+    },
+    {
+      "path": "assets/course/速查.md",
+      "sha256": "f049f19c0b74f5e6e02e8598abaaa86afdb1c71affeb6b073ce2bfeb854e7d2f"
+    },
+    {
+      "path": "assets/course/错题.md",
+      "sha256": "8229b64e3a48e5d91fd7a59fcff4078c4688e1ce37fcaf1231ad3451da05668a"
+    },
+    {
+      "path": "assets/course/题库.md",
+      "sha256": "4edff2765ecd65d59eddaf34eb1d83887f40d49d316b5b2265bf3da5a024ce30"
+    },
+    {
+      "path": "assets/library/README.md",
+      "sha256": "c7ab9baef0cfb1556661055025ed3a6951b0b897c34db3e963daaa416aac18ca"
+    },
+    {
+      "path": "assets/library/学习者档案.md",
+      "sha256": "67274e8431fde1089a84ec8be2ec8b50f79878e6c3534d2e4ed69fb337aa3e3f"
+    },
+    {
+      "path": "assets/library/学习计划/学期总览.md",
+      "sha256": "17e9854a46f81b8c3525ed2c5717012e6dab600811746776f6bc40d3766ebdfd"
+    },
+    {
+      "path": "assets/library/学习计划/课程清单.md",
+      "sha256": "61a4e36dd0c133992d462899aaecf23bda1e905785dfa2e82220bb2d3200286c"
+    },
+    {
+      "path": "assets/library/检索/README.md",
+      "sha256": "82d25f41e0bc987c96a537bf06dc175a7fafe3f112877b777967835e306dcbd8"
+    },
+    {
+      "path": "assets/library/每日/README.md",
+      "sha256": "1e4637b9cb344fc2ea427423a7372767b83149a0c35a0e1cf6056b056d028371"
+    },
+    {
+      "path": "assets/library/科研/索引.md",
+      "sha256": "f4540a07c52eac7f4172fa6506e2388289f4c55274524d2d47c7a0da651e43a4"
+    },
+    {
+      "path": "assets/library/笔记/00-索引.md",
+      "sha256": "0d47cde2f9263f61a9cb8f999766e27573cf2720496bc2e91ff3ec81e0530d92"
+    },
+    {
+      "path": "assets/library/论文/索引.md",
+      "sha256": "1126b884db8d96d1562256927a0d41863dfb3e67ae5537968060edb266ba0570"
+    },
+    {
+      "path": "assets/library/课程/索引.md",
+      "sha256": "0f5a126a6cfc4de47a6fcc1f1ce7248c9ddd4bec9e776bf0dbc0a6a0b0da7926"
+    },
+    {
+      "path": "assets/project/写作映射.md",
+      "sha256": "52d6f4c441e80b37cc0a6e6bb1413688584386efeb06e96293aae659f2b8d243"
+    },
+    {
+      "path": "assets/project/毕业论文材料/节点与要求.md",
+      "sha256": "da0f47a880fd5092112e3d7e5c3a4702ef074d4f10e79e86044394359b222cc8"
+    },
+    {
+      "path": "assets/project/研究日志.md",
+      "sha256": "9f634333d719d5acf0be852f05f5cbc48ca4707dc2cc7da988a12ef21598970c"
+    },
+    {
+      "path": "assets/project/研究计划.md",
+      "sha256": "d30066c54c20907c76ec2641f233a7450ae3136a7ad66e1484551a965a6a227f"
+    },
+    {
+      "path": "assets/project/结论与证据.md",
+      "sha256": "503d3ca5804888bbbed5643a3734b28d50073a238c53b1ba77530f6cc2fdeb34"
+    },
+    {
+      "path": "assets/project/课题卡.md",
+      "sha256": "3169a899db97d01f45992114a6cc12be74c0c8904504d3e4ef6c2237c67b1b1e"
+    },
+    {
+      "path": "assets/templates/决策日志模板.md",
+      "sha256": "bc71a48b499521df3e8031db62590f55317dce15c029f4e453fb08feb5422399"
+    },
+    {
+      "path": "assets/templates/协作任务模板.md",
+      "sha256": "88b86544cb7c0dcede4c4f326becb1d8a121ba287d8377977109eb02d6da8084"
+    },
+    {
+      "path": "assets/templates/学习者档案模板.md",
+      "sha256": "66a56c55843e189a4eed9fa8be0f6c3c8ee13e14cdea3d2c27cd5e79fdb4bb50"
+    },
+    {
+      "path": "assets/templates/学术诚信与AI使用记录模板.md",
+      "sha256": "4440e4e1cfc40c87469a438fd11b713e854ce8a380b54fd5e99095e569350875"
+    },
+    {
+      "path": "assets/templates/接续块模板.md",
+      "sha256": "135798f36db261070e4958796c33aa4b3930b172c08b6bf3716257848e5b00ab"
+    },
+    {
+      "path": "assets/templates/最小验证模板.md",
+      "sha256": "733c8c56f103a399c3f3a3605e8768ba830ad8a88344f2f948f7118bfab20aaf"
+    },
+    {
+      "path": "assets/templates/极简知识体系笔记模板.md",
+      "sha256": "0c51d18724a32c4b9cd624ed1f0f7301400b6cb3f6beefc291f58e210f07cbab"
+    },
+    {
+      "path": "assets/templates/统一检索日志模板.md",
+      "sha256": "d3dfb378a05776b0105300db877fd6d9ed6fef03986df36ceca42b890af9266c"
+    },
+    {
+      "path": "assets/templates/网课视频笔记模板.md",
+      "sha256": "a37837e4670f37b06676445b430b93ef86d7e595cc9dcdefdb9f40821e8e25c0"
+    },
+    {
+      "path": "assets/templates/论文阅读记录模板.md",
+      "sha256": "9175cea035a7cd26e19473436a21d3098fc118158212cfe87ffc1bcac38acead"
+    },
+    {
+      "path": "assets/templates/证据与写作映射模板.md",
+      "sha256": "10abbc3ef8f029bd55f8e5ad3387a37e015fe0b52e7fe6ad9d51393e6e23e7ba"
+    },
+    {
+      "path": "assets/templates/课题与毕业论文双轨模板.md",
+      "sha256": "dfa8f8f99e6bb1f391eff132ca7b97146dc2e89d7952b49359e0eff9bce59f7d"
+    }
+  ],
+  "book_sha256": "6e61ef90446624dcec4e3291320fc065e1dc05db0e650246c437d9d9f64729ee",
+  "flat_sha256": "4f10202a1c7e81cfcac9748b8615c7330342b18ff553e6f7c37dbb7d3bbe15de"
+}

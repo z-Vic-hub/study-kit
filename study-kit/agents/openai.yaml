@@ -1,0 +1,6 @@
+interface:
+  display_name: "study-kit 学习与科研助手"
+  short_description: "课程学习、考试冲刺、论文阅读、课题研究与毕业论文的一体化助手"
+  default_prompt: "使用 $study-kit，先了解我的学习目标和偏好，帮助我在当前项目开始学习。"
+policy:
+  allow_implicit_invocation: true

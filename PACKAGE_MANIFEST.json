@@ -1,0 +1,373 @@
+{
+  "name": "study-kit",
+  "version": "2.5.3",
+  "release_date": "2026-11-18",
+  "manifest_scope": "All public repository files except this manifest and ignored runtime files.",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "91a6bbfae2821cdfade1479af939eec3269eb4f914a80c50484aa8402b8ede1f",
+      "bytes": 169
+    },
+    {
+      "path": ".github/workflows/validate.yml",
+      "sha256": "6a35e54eac1ccfc89418ab1d5b5cbc078cf62bf1f62f81e2e6a90b536d414e91",
+      "bytes": 733
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "6e1b3a54a9db981e1abd3b4026e44fa91ac61e3e1b98f9d30762450d7606839a",
+      "bytes": 634
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "e94825822d53406c3a01173cf6e8910a01df9a6bef64a802cd6b8bfc378d16c4",
+      "bytes": 2363
+    },
+    {
+      "path": "README.md",
+      "sha256": "9d0a88eedff2f2e1bd783e331393091ec7644fa5aec30efd7a5cf7cbcbffe043",
+      "bytes": 7276
+    },
+    {
+      "path": "docs/book_manifest.json",
+      "sha256": "2c600e689d4c905938c87ccf72cb34a373c5140c6318f70ab927f0dd363f9690",
+      "bytes": 8176
+    },
+    {
+      "path": "docs/技能书.md",
+      "sha256": "6e61ef90446624dcec4e3291320fc065e1dc05db0e650246c437d9d9f64729ee",
+      "bytes": 170036
+    },
+    {
+      "path": "study-kit/IMPORT.md",
+      "sha256": "0069445a324d35808a9d033d972f288677899c8efadcf3d7d7379230700c40ab",
+      "bytes": 9015
+    },
+    {
+      "path": "study-kit/SKILL.md",
+      "sha256": "3626995e62eda6044c3683cce47ea084b73d43235ea7d690953870c18d12d9dc",
+      "bytes": 10965
+    },
+    {
+      "path": "study-kit/agents/openai.yaml",
+      "sha256": "293e625864c989342357b8375955946260e867c4ec4cc5cfc5061661466fa98f",
+      "bytes": 336
+    },
+    {
+      "path": "study-kit/assets/course/复习/卡片库.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": "study-kit/assets/course/复习/复习日志.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "study-kit/assets/course/大纲与进度.md",
+      "sha256": "02ca2c01a9f2a9df060bbc6ba9d2173c1f6fcc240882794b37830b84533337c4",
+      "bytes": 342
+    },
+    {
+      "path": "study-kit/assets/course/笔记/索引.md",
+      "sha256": "60ab800c602fa3953370cb47edc258df323c04e2706cc04d6ba48456736ece40",
+      "bytes": 391
+    },
+    {
+      "path": "study-kit/assets/course/课程主页.md",
+      "sha256": "44e9ca5839a5e06293ccca6b40dcef5fb51252749bf669e336065027f6d8b6e3",
+      "bytes": 561
+    },
+    {
+      "path": "study-kit/assets/course/速查.md",
+      "sha256": "f049f19c0b74f5e6e02e8598abaaa86afdb1c71affeb6b073ce2bfeb854e7d2f",
+      "bytes": 1038
+    },
+    {
+      "path": "study-kit/assets/course/错题.md",
+      "sha256": "8229b64e3a48e5d91fd7a59fcff4078c4688e1ce37fcaf1231ad3451da05668a",
+      "bytes": 261
+    },
+    {
+      "path": "study-kit/assets/course/题库.md",
+      "sha256": "4edff2765ecd65d59eddaf34eb1d83887f40d49d316b5b2265bf3da5a024ce30",
+      "bytes": 227
+    },
+    {
+      "path": "study-kit/assets/library/.study-kit.json",
+      "sha256": "a0143042027ee3cc15f4d45921ad2df7bc986896c5007b524efccd4862844685",
+      "bytes": 61
+    },
+    {
+      "path": "study-kit/assets/library/README.md",
+      "sha256": "c7ab9baef0cfb1556661055025ed3a6951b0b897c34db3e963daaa416aac18ca",
+      "bytes": 947
+    },
+    {
+      "path": "study-kit/assets/library/学习者档案.md",
+      "sha256": "67274e8431fde1089a84ec8be2ec8b50f79878e6c3534d2e4ed69fb337aa3e3f",
+      "bytes": 1511
+    },
+    {
+      "path": "study-kit/assets/library/学习计划/学期总览.md",
+      "sha256": "17e9854a46f81b8c3525ed2c5717012e6dab600811746776f6bc40d3766ebdfd",
+      "bytes": 331
+    },
+    {
+      "path": "study-kit/assets/library/学习计划/课程清单.md",
+      "sha256": "61a4e36dd0c133992d462899aaecf23bda1e905785dfa2e82220bb2d3200286c",
+      "bytes": 214
+    },
+    {
+      "path": "study-kit/assets/library/检索/README.md",
+      "sha256": "82d25f41e0bc987c96a537bf06dc175a7fafe3f112877b777967835e306dcbd8",
+      "bytes": 372
+    },
+    {
+      "path": "study-kit/assets/library/每日/README.md",
+      "sha256": "1e4637b9cb344fc2ea427423a7372767b83149a0c35a0e1cf6056b056d028371",
+      "bytes": 221
+    },
+    {
+      "path": "study-kit/assets/library/科研/索引.md",
+      "sha256": "f4540a07c52eac7f4172fa6506e2388289f4c55274524d2d47c7a0da651e43a4",
+      "bytes": 241
+    },
+    {
+      "path": "study-kit/assets/library/笔记/00-索引.md",
+      "sha256": "0d47cde2f9263f61a9cb8f999766e27573cf2720496bc2e91ff3ec81e0530d92",
+      "bytes": 236
+    },
+    {
+      "path": "study-kit/assets/library/论文/索引.md",
+      "sha256": "1126b884db8d96d1562256927a0d41863dfb3e67ae5537968060edb266ba0570",
+      "bytes": 445
+    },
+    {
+      "path": "study-kit/assets/library/课程/索引.md",
+      "sha256": "0f5a126a6cfc4de47a6fcc1f1ce7248c9ddd4bec9e776bf0dbc0a6a0b0da7926",
+      "bytes": 153
+    },
+    {
+      "path": "study-kit/assets/project/写作映射.md",
+      "sha256": "52d6f4c441e80b37cc0a6e6bb1413688584386efeb06e96293aae659f2b8d243",
+      "bytes": 2286
+    },
+    {
+      "path": "study-kit/assets/project/毕业论文材料/节点与要求.md",
+      "sha256": "da0f47a880fd5092112e3d7e5c3a4702ef074d4f10e79e86044394359b222cc8",
+      "bytes": 443
+    },
+    {
+      "path": "study-kit/assets/project/研究日志.md",
+      "sha256": "9f634333d719d5acf0be852f05f5cbc48ca4707dc2cc7da988a12ef21598970c",
+      "bytes": 2687
+    },
+    {
+      "path": "study-kit/assets/project/研究计划.md",
+      "sha256": "d30066c54c20907c76ec2641f233a7450ae3136a7ad66e1484551a965a6a227f",
+      "bytes": 506
+    },
+    {
+      "path": "study-kit/assets/project/结论与证据.md",
+      "sha256": "503d3ca5804888bbbed5643a3734b28d50073a238c53b1ba77530f6cc2fdeb34",
+      "bytes": 2074
+    },
+    {
+      "path": "study-kit/assets/project/课题卡.md",
+      "sha256": "3169a899db97d01f45992114a6cc12be74c0c8904504d3e4ef6c2237c67b1b1e",
+      "bytes": 433
+    },
+    {
+      "path": "study-kit/assets/templates/决策日志模板.md",
+      "sha256": "bc71a48b499521df3e8031db62590f55317dce15c029f4e453fb08feb5422399",
+      "bytes": 610
+    },
+    {
+      "path": "study-kit/assets/templates/协作任务模板.md",
+      "sha256": "88b86544cb7c0dcede4c4f326becb1d8a121ba287d8377977109eb02d6da8084",
+      "bytes": 1470
+    },
+    {
+      "path": "study-kit/assets/templates/学习者档案模板.md",
+      "sha256": "66a56c55843e189a4eed9fa8be0f6c3c8ee13e14cdea3d2c27cd5e79fdb4bb50",
+      "bytes": 1841
+    },
+    {
+      "path": "study-kit/assets/templates/学术诚信与AI使用记录模板.md",
+      "sha256": "4440e4e1cfc40c87469a438fd11b713e854ce8a380b54fd5e99095e569350875",
+      "bytes": 2894
+    },
+    {
+      "path": "study-kit/assets/templates/接续块模板.md",
+      "sha256": "135798f36db261070e4958796c33aa4b3930b172c08b6bf3716257848e5b00ab",
+      "bytes": 797
+    },
+    {
+      "path": "study-kit/assets/templates/最小验证模板.md",
+      "sha256": "733c8c56f103a399c3f3a3605e8768ba830ad8a88344f2f948f7118bfab20aaf",
+      "bytes": 1423
+    },
+    {
+      "path": "study-kit/assets/templates/极简知识体系笔记模板.md",
+      "sha256": "0c51d18724a32c4b9cd624ed1f0f7301400b6cb3f6beefc291f58e210f07cbab",
+      "bytes": 3314
+    },
+    {
+      "path": "study-kit/assets/templates/统一检索日志模板.md",
+      "sha256": "d3dfb378a05776b0105300db877fd6d9ed6fef03986df36ceca42b890af9266c",
+      "bytes": 5697
+    },
+    {
+      "path": "study-kit/assets/templates/网课视频笔记模板.md",
+      "sha256": "a37837e4670f37b06676445b430b93ef86d7e595cc9dcdefdb9f40821e8e25c0",
+      "bytes": 665
+    },
+    {
+      "path": "study-kit/assets/templates/论文阅读记录模板.md",
+      "sha256": "9175cea035a7cd26e19473436a21d3098fc118158212cfe87ffc1bcac38acead",
+      "bytes": 3770
+    },
+    {
+      "path": "study-kit/assets/templates/证据与写作映射模板.md",
+      "sha256": "10abbc3ef8f029bd55f8e5ad3387a37e015fe0b52e7fe6ad9d51393e6e23e7ba",
+      "bytes": 2994
+    },
+    {
+      "path": "study-kit/assets/templates/课题与毕业论文双轨模板.md",
+      "sha256": "dfa8f8f99e6bb1f391eff132ca7b97146dc2e89d7952b49359e0eff9bce59f7d",
+      "bytes": 1828
+    },
+    {
+      "path": "study-kit/references/academic_integrity.md",
+      "sha256": "e4fbb53c82ac1b3541ad4f455158daaabd927bb5053be78ea1bb49d75dfd2a72",
+      "bytes": 8227
+    },
+    {
+      "path": "study-kit/references/connections.md",
+      "sha256": "acf337f951b031335a832ad9f6485cabea2c36dd609252a648e09648e2b576a6",
+      "bytes": 5247
+    },
+    {
+      "path": "study-kit/references/exam.md",
+      "sha256": "a14648ad9ac335fb1cfc8739902a0c12e577fd3f5b44de7f07be73e83e07c8a7",
+      "bytes": 1754
+    },
+    {
+      "path": "study-kit/references/library.md",
+      "sha256": "c013d1bb42898a4be549878f88ac8db88c86571149de5f2ee35209e06476f837",
+      "bytes": 3056
+    },
+    {
+      "path": "study-kit/references/note_refine.md",
+      "sha256": "0063f7e419426bd22a55d4eaa7a4ff6b8093a4013bdaa1550420ee406d4c7ad7",
+      "bytes": 7265
+    },
+    {
+      "path": "study-kit/references/notes.md",
+      "sha256": "8d8915f85f30c75f58eea8f4e3ee9d72e753558448837284fa3e3afb09c2bc26",
+      "bytes": 6387
+    },
+    {
+      "path": "study-kit/references/onboarding.md",
+      "sha256": "e4e009080535bc22c5f879b25681521d48656efb43f845ae0db8efba23a2ff19",
+      "bytes": 918
+    },
+    {
+      "path": "study-kit/references/papers.md",
+      "sha256": "c6cd76ef58c3618082f3f3d8cc158b103c9ff66b9c99ec11faa8baabec21d2f7",
+      "bytes": 9954
+    },
+    {
+      "path": "study-kit/references/quickref.md",
+      "sha256": "66ca49f0fd78787574ffa8d1a6590c5057fe55ca4fd9351c1634d9a6d594f7d5",
+      "bytes": 2614
+    },
+    {
+      "path": "study-kit/references/quiz.md",
+      "sha256": "b9af0031e593e986a72e11a201a418ff5798948ca4855ae76c1385dc3da29cc3",
+      "bytes": 2341
+    },
+    {
+      "path": "study-kit/references/research.md",
+      "sha256": "62736d135c446c34eda1854f81f815ca5058d7bbea18123aa157f357f769d49e",
+      "bytes": 7707
+    },
+    {
+      "path": "study-kit/references/review.md",
+      "sha256": "49459f4cd3000a540a5c9facfcc71e6149fc3a9b7cda33d6fcf9bc0e5f709358",
+      "bytes": 1778
+    },
+    {
+      "path": "study-kit/references/teach.md",
+      "sha256": "2d61275d95950dec4d8df9ea2339fc61ea9ec5d8e7259ae3db872075427d3bbf",
+      "bytes": 2218
+    },
+    {
+      "path": "study-kit/references/thesis.md",
+      "sha256": "b50122e270ef19c320df6f4227741578842409194f27a9049586a72ef258f115",
+      "bytes": 6695
+    },
+    {
+      "path": "study-kit/references/tools.md",
+      "sha256": "4a04fe004edf4352396bf91e8c473f4211b4889747cfdb32ca2f4a68ec982310",
+      "bytes": 9523
+    },
+    {
+      "path": "study-kit/references/user_profile.md",
+      "sha256": "093973c5b18071924109733a9ea42754b90e661009459ebb84ae925eeb3a9fe6",
+      "bytes": 11149
+    },
+    {
+      "path": "study-kit/references/video_course.md",
+      "sha256": "b6ab9b3a6fadf4c19cea1301913b1359f73fee0514fd138806ac3188ecf04605",
+      "bytes": 8231
+    },
+    {
+      "path": "study-kit/references/weekly.md",
+      "sha256": "96545173d3c5f6c72cfb25888be7d9fec9c4ffc9965bf90f02a3c82cfac414ad",
+      "bytes": 1430
+    },
+    {
+      "path": "study-kit/scripts/build_book.py",
+      "sha256": "fb318dc8fa4f64dbd66170e5073c93e0e0dc685b2273bdbe5b8ef9cf002e9bad",
+      "bytes": 5958
+    },
+    {
+      "path": "study-kit/scripts/review_cards.py",
+      "sha256": "54d923217ae188f9af38540811e2a5350325749b081d63d0a7200b1d3eee0172",
+      "bytes": 15959
+    },
+    {
+      "path": "study-kit/scripts/study_library.py",
+      "sha256": "1294d900ce31bd80cda7f9cc0a94eb4554618df96aba894c8f18f8eb6a781083",
+      "bytes": 23502
+    },
+    {
+      "path": "study-kit/study-kit.flat.md",
+      "sha256": "4f10202a1c7e81cfcac9748b8615c7330342b18ff553e6f7c37dbb7d3bbe15de",
+      "bytes": 157279
+    },
+    {
+      "path": "study-kit/tests/test_review_cards.py",
+      "sha256": "7aabf9af8b587d96e7350b96912f4f47e84cd8cb35247bd0cabd6d0c80e228ea",
+      "bytes": 9858
+    },
+    {
+      "path": "study-kit/tests/test_study_library.py",
+      "sha256": "d7145a3d2a705be2f42379e37b8c921425fbc5f355d9035f2657ca59edf5a397",
+      "bytes": 10695
+    },
+    {
+      "path": "study-kit/用户简明说明.md",
+      "sha256": "e44283efc2411b481bbefd1f1aa9e66eff6d085ddc2eaf202036df3a54044413",
+      "bytes": 3537
+    },
+    {
+      "path": "tools/validate_package.py",
+      "sha256": "8ecf73732f86d10ae46ec1bd33258eb399229075c965306d187cee3add061439",
+      "bytes": 8993
+    }
+  ]
+}
